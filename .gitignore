@@ -1,0 +1,5 @@
+.DS_Store
+*-workspace/
+evals/results/
+# Документ организаторов хакатона не распространяем: положи свой PDF в files/ перед прогоном.
+jury-audit/evals/santa-prod-vs-tz/files/*.pdf
